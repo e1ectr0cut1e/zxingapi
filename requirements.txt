@@ -1,6 +1,6 @@
 --no-binary=zxing-cpp
-fastapi~=0.101.0
-zxing-cpp~=2.1.0
-Pillow~=10.0.0
-python-multipart~=0.0.6
-uvicorn~=0.23.2
+fastapi~=0.168.0
+zxing-cpp~=3.2.2
+Pillow~=13.0.0
+python-multipart~=0.0.34
+uvicorn~=0.56.0

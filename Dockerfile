@@ -1,4 +1,4 @@
-FROM python:3.11-alpine
+FROM python:3.16-alpine
 WORKDIR /app
 COPY requirements.txt requirements.txt
 RUN apk add --no-cache --virtual .build-deps python3-dev make gcc g++ libc-dev && \

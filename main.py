@@ -24,7 +24,7 @@ async def read(
             zxingcpp.barcode_formats_from_str(formats)
             if formats
             else zxingcpp.barcode_format_from_str(format)
-        )
+        ) if format or formats else []
     except ValueError as e:
         response.status_code = 400
         return {"error": str(e)}
